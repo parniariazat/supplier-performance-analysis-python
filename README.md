@@ -103,9 +103,10 @@ pip install -r requirements.txt
 python supplier_analysis.py
 
 Outputs will be saved in:
-outputs_supplier/
+outputs/
 
 ---
 
 ## Author
+
 Parnia Riazat
